@@ -1,0 +1,187 @@
+/* =========================
+   Shuhan Website Style
+   Dark Teal / Black Theme
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #FFFFFF;
+  background: #010001;
+}
+
+/* Main page container */
+.page {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 55px 50px;
+}
+
+/* Two-column homepage layout */
+.top-section {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 70px;
+  align-items: start;
+}
+
+/* Name */
+h1 {
+  color: #FFFFFF;
+  font-size: 46px;
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Pronunciation under name */
+.pronunciation {
+  color: #367D8A;
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+/* Big greeting */
+h2 {
+  color: #FFFFFF;
+  font-size: 64px;
+  font-weight: 300;
+  margin: 60px 0 25px;
+  letter-spacing: 1px;
+}
+
+/* Normal text */
+p {
+  font-size: 21px;
+  line-height: 1.65;
+  margin-bottom: 24px;
+  color: #FFFFFF;
+}
+
+/* Links */
+a {
+  color: #367D8A;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+a:hover {
+  color: #FFFFFF;
+}
+
+/* Right-side image */
+.profile-photo {
+  width: 100%;
+  max-width: 340px;
+  border-radius: 12px;
+  display: block;
+  margin-left: auto;
+  object-fit: cover;
+  border: 2px solid #285F6B;
+  box-shadow: 0 20px 60px rgba(54, 125, 138, 0.25);
+}
+
+/* Right-side card */
+.right {
+  background: linear-gradient(
+    180deg,
+    rgba(40, 95, 107, 0.35),
+    rgba(19, 51, 54, 0.55)
+  );
+  padding: 24px;
+  border-radius: 18px;
+  border: 1px solid rgba(54, 125, 138, 0.35);
+}
+
+/* Text under image */
+.contact-box {
+  margin-top: 30px;
+  padding: 18px 20px;
+  background: #133336;
+  border-left: 4px solid #367D8A;
+  border-radius: 10px;
+}
+
+.contact-box p {
+  font-size: 20px;
+  line-height: 1.4;
+  margin: 0;
+  color: #FFFFFF;
+}
+
+.guess-location {
+  font-size: 24px;
+  font-weight: 600;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+/* Optional list styling for project/music pages */
+ul {
+  font-size: 21px;
+  line-height: 1.8;
+  color: #FFFFFF;
+}
+
+li::marker {
+  color: #367D8A;
+}
+
+/* Slight text spacing */
+.left {
+  padding-right: 10px;
+}
+
+/* Selection color */
+::selection {
+  background: #367D8A;
+  color: #FFFFFF;
+}
+
+/* Mobile/tablet layout */
+@media (max-width: 850px) {
+  .page {
+    padding: 35px 25px;
+  }
+
+  .top-section {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .right {
+    order: -1;
+    padding: 18px;
+  }
+
+  .profile-photo {
+    margin: 0 auto;
+    max-width: 280px;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+
+  .pronunciation {
+    font-size: 18px;
+  }
+
+  h2 {
+    font-size: 42px;
+    margin-top: 35px;
+  }
+
+  p {
+    font-size: 18px;
+  }
+
+  ul {
+    font-size: 18px;
+  }
+}
